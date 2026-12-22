@@ -1,0 +1,71 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-emerald-deep: #063723;
+  --color-emerald-primary: #0b4f32;
+  --color-emerald-rich: #136a43;
+  --color-emerald-soft: #eaf5ef;
+  --color-gold-primary: #c99a2e;
+  --color-gold-light: #e7c976;
+  --color-gold-pale: #fbf6e6;
+  --color-ivory: #f8faf8;
+  --color-ink: #0f2419;
+  --font-sans: var(--font-plus-jakarta), "Segoe UI", system-ui, sans-serif;
+  --font-serif: var(--font-playfair), Georgia, serif;
+  --font-arabic: var(--font-amiri), "Traditional Arabic", serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #f8faf8;
+  color: #0f2419;
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+
+.islamic-pattern {
+  background-color: #063723;
+  background-image:
+    radial-gradient(circle at 25% 25%, rgba(201, 154, 46, 0.14) 0%, transparent 45%),
+    radial-gradient(circle at 75% 75%, rgba(19, 106, 67, 0.35) 0%, transparent 50%),
+    linear-gradient(135deg, rgba(201, 154, 46, 0.06) 25%, transparent 25%),
+    linear-gradient(225deg, rgba(201, 154, 46, 0.06) 25%, transparent 25%),
+    linear-gradient(45deg, rgba(201, 154, 46, 0.05) 25%, transparent 25%),
+    linear-gradient(315deg, rgba(201, 154, 46, 0.05) 25%, transparent 25%);
+  background-position: 0 0, 0 0, 20px 0, 20px 0, 0 0, 0 0;
+  background-size: 100% 100%, 100% 100%, 40px 40px, 40px 40px, 40px 40px, 40px 40px;
+}
+
+.gold-divider {
+  height: 2px;
+  background: linear-gradient(90deg, transparent, #c99a2e, #e7c976, #c99a2e, transparent);
+}
+
+.font-arabic {
+  font-family: var(--font-arabic);
+  direction: rtl;
+}
+
+.font-display {
+  font-family: var(--font-serif);
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+  }
+  .print-container {
+    box-shadow: none !important;
+    border: 1px solid #d1d5db !important;
+    margin: 0 !important;
+    padding: 16px !important;
+    max-width: 100% !important;
+  }
+}
